@@ -1,0 +1,35 @@
+[
+  {
+    "title": "Paneer Butter Masala",
+    "cuisine": "Indian",
+    "rating": 4.5,
+    "description": "Panner with non its a perfect combination.",
+    "prep_time":11,
+    "cook_time":21,
+    "total_time":32,
+    "nutrients":"Nutirion",
+    "serves":"Serves"
+  },
+  {
+    "title": "Parotta",
+    "cuisine": "Indian",
+    "rating": 4.7,
+    "description": "Parotta with chettinadu chicken nice combination.",
+    "prep_time":11,
+     "cook_time":21,
+    "total_time":32,
+    "nutrients":"Nutirion",
+    "serves":"Serves"
+  },
+  {
+    "title": "Biriyani",
+    "cuisine": "Indian",
+    "rating": 4.8,
+    "description": "SS Biriyani with bread halwa is nice try.",
+    "prep_time":11,
+     "cook_time":21,
+    "total_time":32,
+    "nutrients":"Nutirion",
+    "serves":"Serves"
+  }
+]

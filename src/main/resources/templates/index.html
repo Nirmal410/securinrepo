@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Application</title>
+</head>
+<body>
+    <h1>Recipe Application</h1>
+
+    <form th:action="@{/import}" method="post" style="margin-bottom:16px;">
+        <button type="submit">Import from JSON</button>
+    </form>
+
+    <h2>Recipes List</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Title</th>
+                <th>Cuisine</th>
+                <th>Rating</th>
+                <th>Description</th>
+                <th>Prep Time</th>
+                <th>Cook Time</th>
+                <th>Total Time</th>
+                <th>Nutrients</th>
+                <th>Serves</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr th:each="recipe : ${recipes}">
+                <td th:text="${recipe.title}"></td>
+                <td th:text="${recipe.cuisine}"></td>
+                <td th:text="${recipe.rating}"></td>
+                <td th:text="${recipe.description}"></td>
+                <td th:text="${recipe.prep_time}"></td>
+                <td th:text="${recipe.cook_time}"></td>
+                <td th:text="${recipe.total_time}"></td>
+                <td th:text="${recipe.nutrients}"></td>
+                <td th:text="${recipe.serves}"></td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
